@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Victory Line</title>
+
+<link rel="stylesheet" href="style.camisa.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Victory Line</h1>
+
+<button onclick="cadastro.classList.remove('oculto')">
+Adicionar Camisa
+</button>
+
+</header>
+
+
+<main></main>
+
+
+
+<div id="cadastro" class="modal oculto">
+
+<div class="janela">
+
+<h2>Adicionar Camisa</h2>
+
+<form id="formCad">
+
+<label>Nome da Camisa</label>
+<input type="text" id="nome" required>
+
+
+<label>Categoria</label>
+<select id="categoria">
+<option value="MANGA_C">Manga Curta</option>
+<option value="MANGA_L">Manga Longa</option>
+<option value="REGATA">Regata</option>
+</select>
+
+<label>Valor da Camisa</label>
+<input type="text" id="valorCamisa">
+
+<label>URL da imagem</label>
+<input type="text" id="urlImagem">
+
+<label>Marca</label>
+<textarea id="marca" required></textarea>
+
+
+<br><br>
+
+<button type="reset" onclick="cadastro.classList.add('oculto')">
+Cancelar
+</button>
+
+<button type="submit">
+Salvar
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<div id="detalhes" class="modal oculto">
+
+<div class="janela">
+
+<h2 id="tituloCamisa"></h2>
+
+<img id="imgCamisa">
+
+<p><b>Nome</b></p>
+<input type="text" id="nomeEdit">
+<p><b>Imagem (URL)</b></p>
+<input type="text" id="imgEdit">
+<p><b>Categoria</b></p>
+<select id="categoriaEdit">
+<option value="MANGA_C">Manga Curta</option>
+<option value="MANGA_L">Manga Longa</option>
+<option value="REGATA">Regata</option>
+</select>
+
+<p><b>Valor da Camisa</b></p>
+<input type="number" id="valorEdit">
+
+<p><b>Marca</b></p>
+<textarea id="marcaEdit"></textarea>
+
+<br><br>
+
+<button onclick="salvarCamisa()">Salvar</button>
+
+<button onclick="excluirCamisaAtual()">Excluir</button>
+
+<button onclick="detalhes.classList.add('oculto')">
+Fechar
+</button>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
